@@ -21,7 +21,7 @@ The architecture of this app emphasizes clean code, separation of concerns, and 
 
 1. **Clone the repository:**
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone (https://github.com/Mohamed-shamel1/Chapter_One.git)
    cd task-manager
 
 ## 2. **Install dependencies:**
