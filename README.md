@@ -1,50 +1,58 @@
-# Welcome to your Expo app 👋
+# Chapter One Tech Screen: Task Manager App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📱 Overview
+[cite_start]This project is a simple Task Manager application built with React Native for the Chapter One Tech Screen[cite: 2]. [cite_start]The primary objective is to demonstrate frontend development skills, user interaction, and state management by allowing users to efficiently manage their daily tasks[cite: 3, 4, 5]. 
 
-## Get started
+The architecture of this app emphasizes clean code, separation of concerns, and a scalable folder structure.
 
-1. Install dependencies
+## ✨ Features
+* [cite_start]**Add Task:** Users can easily add a new task with a brief description[cite: 11].
+* **Mark as Complete:** Users can tap a task to mark it as complete. [cite_start]The app provides clear visual feedback (strikethrough text and color dimming) to distinguish completed tasks from incomplete ones[cite: 12, 17].
+* [cite_start]**Delete Task:** Users can instantly remove a task from the list using the "Delete" button[cite: 13].
+* [cite_start]**Task List:** All tasks (both complete and incomplete) are displayed in an optimized list view using `FlatList`[cite: 14].
+* [cite_start]**Dynamic Theme Support (Bonus):** The UI automatically adapts to the user's device settings (Dark/Light mode) for an intuitive and responsive user experience[cite: 38].
+* **Clean Architecture:** The application logic is decoupled from the UI using a custom hook (`useTasks`), and the interface is broken down into reusable components (`TaskInput`, `TaskItem`).
 
+## 🛠️ State Management
+[cite_start]As per the project requirements, this application relies entirely on **local component state** to manage tasks (`useState` hook)[cite: 19]. [cite_start]No external storage or advanced state management solutions (like Redux or Zustand) were implemented, demonstrating a solid understanding of fundamental React Native state and props[cite: 19, 20, 21].
+
+## 🚀 Instructions for Setting Up and Running
+[cite_start]Follow these steps to run the application locally on your machine[cite: 24]:
+
+1. **Clone the repository:**
    ```bash
-   npm install
-   ```
+   git clone <YOUR_GITHUB_REPO_URL>
+   cd task-manager
 
-2. Start the app
+## 2. **Install dependencies:**
+   ```npm install```
 
-   ```bash
-   npx expo start
-   ```
+## 3. **Start the development server:**
+   ```npx expo start```
 
-In the output, you'll find options to open the app in a
+## 4. **Run the App:**
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. Download the **Expo Go** app on your iOS or Android physical device.
+2. Scan the QR code presented in your terminal to run the app live.
+3. Alternatively:
+   - Press **`a`** to open it in an **Android Emulator**.
+   - Press **`i`** to open it in an **iOS Simulator** (if configured).
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## 📚 Third-Party Libraries
 
-When you're ready, run:
+To strictly adhere to the project constraints and focus on core React Native concepts, the use of external libraries was kept to an absolute minimum.
 
-```bash
-npm run reset-project
-```
+- **Expo (`expo` / `expo-router`)**  
+  Used strictly as the recommended starter template for scaffolding and environment setup.
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- **React Native Core UI**  
+  The app features a clean and intuitive user interface built entirely using the default UI components provided by React Native:
+  - `View`
+  - `Text`
+  - `TextInput`
+  - `TouchableOpacity`
+  - `FlatList`
 
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+No external UI libraries (such as **NativeBase** or **UI Kitten**) were used.
